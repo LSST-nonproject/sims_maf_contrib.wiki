@@ -4,8 +4,14 @@ If you have a nice demo of the Metric Analysis Framework code in action in your 
 
 ## Transient Science Collaboration
 
+Metrics relating to the detection, characterization and measurement of optical transients.
+
 ## Dark Energy Science Collaboration
+
+Metrics relating to the measurement of cosmological parameters.
 
 * **Time Delay Cosmography** Evaluating the mean accuracy and precision in gravitationally-lensed quasar image time delays, based on the results of the first [Time Delay Challenge](http://timedelaychallenge.org/).
 
-## Extragalactic Science: Galaxies, AGN, Gravitational Lensing, Large Scale Structure etc.
+## Extragalactic Science Collaborations
+
+Metrics relating to various investigations of galaxies and AGN.
