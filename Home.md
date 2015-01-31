@@ -10,7 +10,7 @@ Metrics relating to the detection, characterization and measurement of optical t
 
 Metrics relating to the measurement of cosmological parameters.
 
-* **Time Delay Cosmography** Evaluating the mean accuracy and precision in gravitationally-lensed quasar image time delays, based on the results of the first [Time Delay Challenge](http://timedelaychallenge.org/).
+* **Time Delay Lens Cosmography** Evaluating the mean accuracy and precision in gravitationally-lensed quasar image time delays, based on the results of the first [Time Delay Challenge](http://timedelaychallenge.org/).
 
 ## Extragalactic Science Collaborations
 
