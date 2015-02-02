@@ -6,7 +6,7 @@ If you have a nice demo of the [Metric Analysis Framework code](https://confluen
     setup sims_maf -t sims
     setup sims_maf_contrib
 
-and you'll need to [download an opsim SQL database](https://confluence.lsstcorp.org/display/SIM/MAF+Installation+and+Initial+Examples) to the examples directory.
+and you'll need to [download an opsim SQL database](https://confluence.lsstcorp.org/display/SIM/MAF+Installation+and+Initial+Examples) to the examples directory. If this wiki and its links don't give you enough information to get started, you'd better [write an issue](https://github.com/LSST-nonproject/sims_maf_contrib/issues).
 
 ## Transient Science Collaboration
 
