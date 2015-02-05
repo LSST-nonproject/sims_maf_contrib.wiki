@@ -4,8 +4,8 @@ In [Liao et al (2014)]() we (the DESC strong lensing analysis working group) der
 
 Here's the program:
 
-* We set up a `Slicer` to divide the OpSim run into `seasons`
-* We use custom MAF metric functions compute the `season` length (in months), `campaign` length (in seasons), and mean night-to-night `cadence` (in days)
-* We combine these diagnostic metrics into the three combined metrics `Accuracy`, `Precision` and `Fraction`, and then plot these as skymaps and associated histograms. 
+* We set up a [`stacker`](https://github.com/LSST-nonproject/sims_maf_contrib/blob/master/mafContrib/seasonStacker.py) to assign each observation in an OpSim run into one of ten (or eleven) `seasons`
+* We use custom MAF metric functions compute the [`season`](https://github.com/LSST-nonproject/sims_maf_contrib/blob/master/mafContrib/seasonLengthMetric.py) length (in months), [`campaign`](https://github.com/LSST-nonproject/sims_maf_contrib/blob/master/mafContrib/campaignLengthMetric.py) length (in seasons), and mean night-to-night [`cadence`](https://github.com/LSST-nonproject/sims_maf_contrib/blob/master/mafContrib/meanNightSeparationMetric.py) (in days)
+* We combine these diagnostic metrics into the [three combined metrics](https://github.com/LSST-nonproject/sims_maf_contrib/blob/master/mafContrib/tdcMetric.py) `Accuracy`, `Precision` and `Fraction`, and then plot these as skymaps and associated histograms. 
 
 Lynne Jones walks you through the whole MAF calculation and plotting process [here](http://nbviewer.ipython.org/github/LSST-nonproject/sims_maf_contrib/blob/master/ipython/Time%20Delay%20Accuracy.ipynb). Check it out, her plots are really nice!
