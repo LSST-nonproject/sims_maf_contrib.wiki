@@ -12,7 +12,7 @@ and you'll need to [download an opsim SQL database](https://confluence.lsstcorp.
 
 Metrics relating to the detection, characterization and measurement of optical transients.
 
-* **[Periodic variables](https://github.com/LSST-nonproject/sims_maf_contrib/wiki/Periodic-variables) Evaluating the accuracy of period recovery and uniformity of phase coverage for periodic variables. 
+* **[Periodic variables](https://github.com/LSST-nonproject/sims_maf_contrib/wiki/Periodic-variables)** Evaluating the accuracy of period recovery and uniformity of phase coverage for periodic variables. 
 * ...
 * ... 
 
