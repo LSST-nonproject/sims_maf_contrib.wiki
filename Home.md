@@ -1,12 +1,12 @@
 Welcome to the LSST project Simulations Group's MAF contributions wiki!
 
-If you have a nice demo of the [Metric Analysis Framework code](https://confluence.lsstcorp.org/display/SIM/MAF+Installation+and+Initial+Examples) in action in your science area, please add it to the list below. If you want to run the examples yourself, don't forget to start your session with:
+If you have a nice demo of the [Metric Analysis Framework code](https://confluence.lsstcorp.org/display/SIM/MAF+documentation) in action in your science area, please add it to the list below. If you want to run the examples yourself, don't forget to start your session with:
 
     loadLSST.csh
     setup sims_maf -t sims
     setup sims_maf_contrib
 
-and you'll need to [download an opsim SQL database](https://confluence.lsstcorp.org/display/SIM/MAF+Installation+and+Initial+Examples) to the examples directory. If this wiki and its links don't give you enough information to get started, you'd better [write an issue](https://github.com/LSST-nonproject/sims_maf_contrib/issues).
+and you'll need to [download an opsim SQL database](https://confluence.lsstcorp.org/display/SIM/Cadence+Workshop+Simulated+Surveys) to the examples directory. If this wiki and its links don't give you enough information to get started, you'd better [write an issue](https://github.com/LSST-nonproject/sims_maf_contrib/issues).
 
 ## Transient Science Collaboration
 
