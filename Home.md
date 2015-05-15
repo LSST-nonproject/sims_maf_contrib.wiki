@@ -6,7 +6,7 @@ If you have a nice demo of the [Metric Analysis Framework code](https://confluen
     setup sims_maf -t sims
     setup sims_maf_contrib
 
-and you'll need to [download an opsim SQL database](https://confluence.lsstcorp.org/display/SIM/Cadence+Workshop+Simulated+Surveys) to the examples directory. Before all this, of course, you'll need to [install the LSST DM stack, including the sims packages](https://confluence.lsstcorp.org/display/SIM/Catalogs+and+MAF). It's fairly common to have difficulties with this, but you can at least [search the lsst-dm-stack-users email list for solved problems](http://tinyurl.com/search-lsst-dm-stack-users).
+and you'll need to [download an opsim SQL database](https://confluence.lsstcorp.org/display/SIM/Cadence+Workshop+Simulated+Surveys) to the examples directory. Before all this, of course, you'll need to [install the LSST DM stack, including the sims packages](https://confluence.lsstcorp.org/display/SIM/Catalogs+and+MAF). It's fairly common to have difficulties with this: if you do, you could try [checking your shell for troublesome environment variables](https://confluence.lsstcorp.org/display/LSWUG/Building+the+LSST+Stack+from+Source) and then  [searching the lsst-dm-stack-users email list for problems that have already been solved](http://tinyurl.com/search-lsst-dm-stack-users).
 
 If all this is not enough to get started, you'd better [write an issue](https://github.com/LSST-nonproject/sims_maf_contrib/issues).
 
