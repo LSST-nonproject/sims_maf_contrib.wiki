@@ -22,7 +22,7 @@ Setup the package, to get the modules onto your PYTHONPATH:
 
 If you don't do this you'll get an import error.
 
-Likewise, to get a local copy of the MAF notebooks, that you can copy and extend:
+Likewise, to get a local copy of the [MAF notebooks](https://github.com/lsst-sims/sims_maf_notebooks), that you can copy and extend:
 
     git clone  git@github.com:LSST-nonproject/sims_maf_notebooks.git
 
