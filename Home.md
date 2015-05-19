@@ -1,6 +1,6 @@
 Welcome to the LSST project Simulations Group's MAF contributions wiki!
 
-If you have a nice demo of the [Metric Analysis Framework code](https://confluence.lsstcorp.org/display/SIM/MAF+documentation) in action in your science area, please add it to the list below. If you want to run the examples yourself, here are some notes to help you [get started]().
+If you have a nice demo of the [Metric Analysis Framework code](https://confluence.lsstcorp.org/display/SIM/MAF+documentation) in action in your science area, please add it to the list below. If you want to run the examples yourself, here are some notes to help you [get started](https://github.com/LSST-nonproject/sims_maf_contrib/wiki/Getting-Started).
 
 ## Transient Science Collaboration
 
