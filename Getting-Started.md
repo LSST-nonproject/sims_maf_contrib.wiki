@@ -22,6 +22,10 @@ Setup the package, to get the modules onto your PYTHONPATH:
 
 If you don't do this you'll get an import error.
 
+Likewise, to get a local copy of the MAF notebooks, that you can copy and extend:
+
+    git clone  git@github.com:LSST-nonproject/sims_maf_notebooks.git
+
 ## Get an OpSim Database
 
 You can [download an opsim SQL database from the LSST DM sims group confluence pages](https://confluence.lsstcorp.org/display/SIM/Cadence+Workshop+Simulated+Surveys). This is probably best stored in the examples directory, but you can put it where you like and adjust the paths to it.
